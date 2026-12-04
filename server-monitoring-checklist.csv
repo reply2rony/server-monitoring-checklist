@@ -1,0 +1,19 @@
+check_id,group,check,server,threshold,level,frequency,status,owner,last_reviewed,note
+MON-01,Watch,CPU load,File server (sample),>80% for 15 min,Warning,Every 5 min,Active,System Admin,2026-11-20,"Sample: baseline first, then threshold."
+MON-02,Watch,CPU load,File server (sample),>95% for 5 min,Critical,Every 5 min,Active,System Admin,2026-11-20,"Sample: sustained load, not a spike."
+MON-03,Watch,Memory use,Email server (sample),>85%,Warning,Every 5 min,Active,System Admin,2026-11-20,Sample: check for a leak if it climbs daily.
+MON-04,Watch,Memory use,Email server (sample),>95%,Critical,Every 5 min,Active,System Admin,2026-11-20,Sample: near-full memory slows everything.
+MON-05,Watch,Disk free space,File server (sample),<20% free,Warning,Daily,Active,System Admin,2026-11-25,Sample: plan cleanup before it becomes urgent.
+MON-06,Watch,Disk free space,File server (sample),<5% free,Critical,Daily,Active,System Admin,2026-11-25,Sample: a full disk stops services.
+MON-07,Watch,Key service running,ERP server (sample),Service stopped,Critical,Every 5 min,Active,ERP Admin,2026-11-20,Sample: no warning level — stopped is critical.
+MON-08,Watch,Backup job success,Backup server (sample),Job failed or not run in 24h,Critical,After each run,Active,Backup Admin,2026-11-28,Sample: a backup that never ran is not a backup.
+MON-09,Watch,Security updates pending,All servers (sample),>10 pending updates,Warning,Weekly,Active,System Admin,2026-11-15,"Sample: review weekly, patch monthly."
+MON-10,Watch,Security updates pending,All servers (sample),Critical update pending >7 days,Critical,Weekly,Not started,System Admin,2026-11-15,Sample: set the review reminder first.
+MON-11,Alert,Test the alerting path,All servers (sample),Test alert received,Warning,Monthly,Active,System Admin,2026-11-01,Sample: an untested alert path is a guess.
+MON-12,Alert,Alert channel watched,All servers (sample),One watched channel,Warning,Monthly,Active,IT Manager,2026-11-01,Sample: alerts go where someone looks.
+MON-13,Respond,First action written per alert,All servers (sample),Action documented,Warning,Monthly,Active,IT Manager,2026-11-10,"Sample: first action, not improvisation."
+MON-14,Respond,Escalation order documented,All servers (sample),"On-call, manager, vendor",Warning,Monthly,Not started,IT Manager,2026-10-20,Sample: write it down before the outage.
+MON-15,Respond,Alert log kept,All servers (sample),Every alert logged,Warning,Daily,Active,Duty Officer,2026-11-28,Sample: the log turns repeats into fixes.
+MON-16,Review,Monthly alert review,All servers (sample),Review held,Warning,Monthly,Active,IT Manager,2026-11-30,"Sample: what fired, what was noise."
+MON-17,Review,Thresholds adjusted,All servers (sample),Noisy thresholds fixed,Warning,Monthly,Paused,System Admin,2026-10-30,Sample: a threshold that cries wolf gets raised or the cause fixed.
+MON-18,Review,Checklist updated for server changes,All servers (sample),List matches live servers,Warning,Monthly,Not started,IT Manager,2026-10-15,Sample: stale lists give false confidence.
